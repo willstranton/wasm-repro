@@ -1,0 +1,11 @@
+load(":type_matchers_test.bzl", "type_matchers_test_suite")
+
+type_matchers_test_suite(name = "type_matchers_tests")
+
+load(":tomli_test.bzl", "tomli_test_suite")
+
+tomli_test_suite(name = "tomli_tests")
+
+load(":tomli-w_test.bzl", "tomliw_test_suite")
+
+tomliw_test_suite(name = "tomliw_tests")

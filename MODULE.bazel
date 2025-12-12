@@ -1,3 +1,9 @@
+bazel_dep(name = "bazel_skylib", version = "1.8.2")
+
 convert = use_repo_rule("//:convert.bzl", "convert")
 
 convert(name = "wasm-repro")
+
+convert_starlark = use_repo_rule("//:convert_starlark.bzl", "convert_starlark")
+
+convert_starlark(name = "tomli-starlark")

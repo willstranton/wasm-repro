@@ -7,3 +7,7 @@ convert(name = "wasm-repro")
 convert_starlark = use_repo_rule("//:convert_starlark.bzl", "convert_starlark")
 
 convert_starlark(name = "tomli-starlark")
+
+convert_bazel_native = use_repo_rule("//:convert_bazel_native.bzl", "convert_bazel_native")
+
+convert_bazel_native(name = "tomlj")
